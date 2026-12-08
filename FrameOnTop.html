@@ -1,0 +1,7 @@
+function makeThisFrameOnTop() {
+    // Verifica se a janela atual está na camada superior do site
+    if (window.top !== window.self) {
+        // Se estiver dentro de um frame, redireciona a janela de topo para a URL atual
+        window.top.location = window.self.location;
+    }
+}
